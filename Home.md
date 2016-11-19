@@ -1,0 +1,2 @@
+Welcome to the LudovicPase wiki!
+Bonjour, c’est Ludovic, je tiens à appuyer les dires de Christian. Effectivement, St-Etienne est un très bon endroit pour investir dans l’[immobilier en région toulousaine](http://www.immobilier31.net/). Les touristes ou les nouveaux résidents adorent cet endroit, on n’attend pas longtemps pour conclure les affaires ! Le coin de la Patte-d’oie est aussi très prisé.
